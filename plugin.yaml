@@ -1,0 +1,13 @@
+name: comments
+version: 1.0.0
+description: "Adds a ::: comments block: reader comments stored in GitHub Discussions, by giscus, loaded after a click"
+head: [bash, ./head.sh]
+blocks:
+  comments:
+    void: true
+    css: |
+      .comments{margin:2em 0}.comments button{font:inherit;padding:8px 18px;border:1px solid var(--border);border-radius:9px;background:var(--surface);color:inherit;cursor:pointer}
+      .comments small{display:block;margin-top:.6em;color:var(--muted)}.comments iframe{width:100%;border:0}
+      @media print{.comments{display:none}}
+    template: Comments need JavaScript.
+    js: [comments.js]
